@@ -1,70 +1,108 @@
-# Rede de Troca de Livros
+# Atividade em Grupo: Questões para Responder
 
-## 1. Introdução
-
-### 1.1 Título do Projeto
-**Rede de Troca de Livros**
-
-### 1.2 Integrantes da Equipe
-- João Decarli
-- Rafael
-- Ruan
-- Guilherme Thomas
-- Bernardo Dal Piva
-
-### 1.3 Demandante
-**Equipe de Desenvolvimento e Gestão da Plataforma**
-
-### 1.4 Descrição do Projeto
-O projeto **Rede de Troca de Livros** visa criar uma plataforma digital para facilitar a troca de livros entre usuários de diferentes perfis literários. A proposta é democratizar o acesso à leitura, incentivar a reutilização de livros e promover a construção de uma comunidade de leitores. A plataforma permitirá aos usuários cadastrar livros que desejam trocar e procurar por livros desejados, funcionando como um sistema de trocas direto entre os participantes.
-
-### 1.5 Motivação para realização do Projeto
-A motivação para o projeto vem da necessidade de tornar a leitura mais acessível, especialmente considerando a alta de preços de livros novos e a grande quantidade de obras literárias que ficam acumuladas nas prateleiras após serem lidas. A digitalização desse processo de troca permitirá maior eficiência, maior alcance e fortalecerá a comunidade de leitores, além de promover a sustentabilidade ao incentivar a reutilização de livros.
-
-### 1.6 Objetivo do Projeto
-O principal objetivo do projeto é desenvolver uma plataforma digital que permita a troca de livros entre usuários, facilitando a descoberta de novos títulos e autores, promovendo o acesso à leitura, a circulação de livros usados e a criação de uma comunidade engajada de leitores. Além disso, a plataforma buscará apoiar a sustentabilidade ao reduzir o desperdício de livros.
+## 1. Quem são os atores envolvidos no software?
+- **Operador de Telemarketing:** Realiza as ligações, registra os resultados e interage com os clientes.
+- **Supervisor:** Acompanha o desempenho dos operadores, monitora campanhas, gera relatórios e gerencia a produtividade da equipe.
+- **Administrador:** Responsável pela gestão geral do sistema, incluindo a criação e gerenciamento de usuários, campanhas e relatórios.
+- **Cliente:** Pessoa que recebe as ligações dos operadores de telemarketing.
+- **Sistema de Banco de Dados:** Armazena os registros de ligações, dados dos operadores, clientes, campanhas e relatórios.
 
 ---
 
-## 2. Engenharia de Requisitos
+## 2. Quais casos de uso foram identificados?
+- **Cadastro de Usuários (Operadores, Supervisores e Administradores):** Permite que o sistema registre os usuários com diferentes permissões.
+- **Cadastro de Campanhas:** Permite que campanhas de telemarketing sejam criadas, associadas aos operadores e definidas com metas.
+- **Registro de Ligações:** Permite que os operadores registrem as ligações realizadas, incluindo o resultado de cada contato.
+- **Geração de Relatórios de Desempenho:** Gera relatórios detalhados sobre o desempenho de operadores, equipes e campanhas.
+- **Notificação de Baixa Produtividade:** Notifica os supervisores quando a produtividade de um operador está abaixo da meta definida.
+- **Busca de Clientes e Histórico de Interações:** Permite que operadores e supervisores consultem dados e interações anteriores com os clientes.
+- **Feedback e Observações sobre Ligações:** Registra feedbacks e observações após cada ligação realizada.
+- **Geração de Gráficos de Progresso de Campanha:** Permite gerar gráficos e visualizar o progresso das campanhas em tempo real.
 
-### 2.1 Requisitos funcionais
-Os requisitos funcionais descrevem as funcionalidades que a plataforma deve oferecer:
-- **Cadastro de Usuários:** Permitir que os usuários criem contas e preencham seus perfis.
-- **Cadastro de Livros:** Permitir que os usuários cadastrem os livros que desejam trocar.
-- **Busca de Livros:** Implementar uma funcionalidade de busca para que os usuários encontrem livros desejados.
-- **Troca de Livros:** Implementar um sistema de troca onde os usuários possam negociar livros entre si.
-- **Recomendações Personalizadas:** O sistema pode sugerir livros com base no histórico e preferências dos usuários.
-- **Avaliação de Livros:** Os usuários poderão avaliar os livros que receberam, garantindo a qualidade das trocas.
-- **Filtros de Busca:** Permitirá a pesquisa de livros por gênero, autor e estado de conservação.
-- **Notificações:** Os usuários serão notificados sobre novas trocas ou livros disponíveis conforme os interesses cadastrados.
-- **Comunicação entre Usuários:** Criar um sistema de mensagens ou chat para facilitar a comunicação durante o processo de troca.
+---
 
-### 2.2 Requisitos não-funcionais e requisitos de qualidade
-Os requisitos não-funcionais são relacionados à forma como o sistema deve operar:
-- **Desempenho:** A plataforma deve ser capaz de suportar um grande número de usuários simultâneos, com tempo de resposta rápido.
-- **Usabilidade:** A interface da plataforma deve ser intuitiva e fácil de navegar, com foco na experiência do usuário.
-- **Segurança:** A plataforma deve garantir a proteção dos dados pessoais dos usuários, com autenticação robusta e criptografia de dados.
-- **Escalabilidade:** A solução deve ser escalável para acomodar o crescimento do número de usuários e livros cadastrados ao longo do tempo.
-- **Acessibilidade:** A plataforma deve ser acessível, com versões compatíveis com dispositivos móveis e diferentes navegadores.
-- **Manutenibilidade:** A arquitetura do sistema deve ser modular para facilitar atualizações e manutenção contínua.
-- **Confiabilidade:** A plataforma deve ser confiável, minimizando o risco de falhas e perdas de dados.
-- **Compatibilidade:** A plataforma deve ser compatível com diferentes sistemas operacionais e dispositivos móveis.
+## 3. Descreva o fluxo principal do caso de uso "Registrar Ligação".
+1. **Início:** O operador acessa o sistema e seleciona a opção de registrar uma nova ligação.
+2. **Identificação do Cliente:** O operador busca o cliente na base de dados ou registra um novo cliente, caso necessário.
+3. **Registro da Ligação:** O operador insere os detalhes da ligação, como data, duração, e resultado (sucesso, recusado, não atendeu, etc.).
+4. **Feedback e Observações:** O operador pode adicionar um feedback ou observação sobre a interação, como pontos positivos ou negativos.
+5. **Salvar e Atualizar Banco de Dados:** O sistema salva os dados da ligação no banco de dados, atualizando o histórico do cliente e o desempenho do operador.
+6. **Notificação de Supervisor (se necessário):** Caso o operador tenha um baixo desempenho ou a ligação tenha um resultado negativo (por exemplo, recusada), uma notificação é enviada ao supervisor.
+7. **Fim:** O operador registra a próxima ligação ou encerra a sessão.
 
-### 2.3 Atores e casos de uso
-Os **atores** são as entidades que interagem com o sistema, e os **casos de uso** são as funcionalidades que o sistema oferece para atender às necessidades desses atores. Alguns exemplos incluem:
+---
 
-#### Atores:
-- **Leitor Curioso:** Usuário que deseja trocar livros, explorar novos gêneros e autores.
-- **Leitor de Clássicos:** Usuário interessado em trocar e encontrar livros clássicos.
-- **Administrador:** Responsável pela gestão da plataforma, controle de trocas e moderação de usuários.
-- **Autor Independente:** Autores que querem divulgar suas obras para a troca na plataforma.
-- **Doadores:** Usuários que querem doar livros para a plataforma sem interesse em trocas.
+## 4. Quais são os requisitos funcionais e não-funcionais mais críticos?
 
-#### Casos de uso:
-- **Cadastro de Usuário:** O Leitor Curioso se cadastra na plataforma, cria um perfil e insere seus livros.
-- **Busca por Livro:** O Leitor de Clássicos pesquisa por livros específicos de sua preferência.
-- **Troca de Livro:** O Leitor Curioso negocia a troca de livros com outro usuário, com base na disponibilidade.
-- **Avaliação de Livro:** O Leitor Curioso avalia um livro recebido após a troca.
-- **Administração do Sistema:** O Administrador monitora o cadastro de livros e usuários, e modera as trocas para garantir qualidade.
+### Funcionais:
+- **Cadastro de Usuários:** O sistema deve permitir o cadastro de operadores, supervisores e administradores.
+- **Cadastro e Gerenciamento de Campanhas:** O sistema deve permitir a criação e o gerenciamento de campanhas de vendas.
+- **Registro de Ligações:** O sistema deve registrar cada ligação realizada, incluindo dados do operador, cliente e resultado da chamada.
+- **Geração de Relatórios de Desempenho:** O sistema deve gerar relatórios sobre o desempenho individual de operadores, equipes e campanhas.
+- **Notificação de Baixa Produtividade:** O sistema deve notificar os supervisores quando um operador atingir um baixo nível de produtividade.
+- **Busca e Histórico de Clientes:** O sistema deve permitir buscar clientes e acessar o histórico de interações com eles.
+- **Feedback sobre Ligações:** O sistema deve permitir o registro de feedbacks sobre as ligações realizadas.
+
+### Não-funcionais:
+- **Acessibilidade via Navegador Web:** O sistema deve ser acessível por meio de navegadores modernos (Chrome, Firefox, Safari, etc.).
+- **Interface Responsiva:** A interface deve se ajustar automaticamente a diferentes dispositivos (desktop, tablet, celular).
+- **Armazenamento de Dados:** Os dados devem ser armazenados em um banco de dados relacional (como MySQL ou PostgreSQL).
+- **Tempo de Resposta Rápido:** O tempo de resposta para a geração de relatórios deve ser inferior a 5 segundos.
+- **Segurança dos Dados de Clientes:** Os dados pessoais dos clientes devem ser criptografados para garantir sua privacidade.
+- **Alta Disponibilidade:** O sistema deve estar disponível 99,9% do tempo, com backup diário de dados.
+
+---
+
+## 5. Quais classes (conceitos) foram identificadas no projeto em questão?
+- **Usuário:** Representa os operadores, supervisores e administradores, com atributos como nome, login, cargo, e permissões.
+- **Campanha:** Representa as campanhas de telemarketing, com dados como nome da campanha, data de início, metas e operadores associados.
+- **Ligação:** Representa as ligações realizadas, incluindo operador, cliente, resultado da ligação e feedback.
+- **Relatório de Desempenho:** Representa o desempenho individual de operadores ou equipes, com métricas como número de ligações realizadas, taxa de sucesso e feedbacks.
+- **Cliente:** Representa os clientes contatados pelos operadores, com informações como nome, telefone, histórico de interações e status.
+- **Supervisor:** Representa o supervisor responsável por monitorar a produtividade dos operadores e gerenciar a equipe.
+- **Administrador:** Representa o administrador do sistema, com permissões para criar usuários, campanhas e gerar relatórios.
+
+---
+
+## 6. Quais desafios o grupo acredita que surgirão durante o desenvolvimento desse projeto?
+- **Escalabilidade:** O sistema precisará lidar com um grande número de registros de ligações e interações de clientes, especialmente se a empresa crescer rapidamente.
+- **Gerenciamento de Produtividade em Tempo Real:** Criar um sistema de monitoramento e notificação de produtividade eficiente, que funcione bem para equipes grandes.
+- **Integração com Outros Sistemas:** Pode ser necessário integrar o CRM com outros sistemas de gestão de clientes ou ferramentas de comunicação de telemarketing.
+- **Segurança dos Dados:** Garantir que os dados dos clientes sejam protegidos adequadamente, especialmente considerando a necessidade de criptografia.
+- **Desempenho em Relatórios:** Gerar relatórios em tempo real para grandes volumes de dados, mantendo o desempenho e a integridade do sistema.
+
+---
+
+## 7. Como garantir que o sistema atenda às expectativas dos usuários finais?
+- **Entrevistas e Pesquisa de Requisitos:** Realizar pesquisas e entrevistas com operadores, supervisores e administradores para entender suas necessidades.
+- **Testes de Usabilidade:** Conduzir testes de usabilidade para garantir que a interface seja intuitiva e fácil de usar.
+- **Feedback Contínuo:** Implementar um sistema de feedback contínuo, onde os usuários possam sugerir melhorias ou reportar problemas.
+- **Prototipagem e MVP:** Criar protótipos iniciais ou uma versão mínima viável (MVP) para que os usuários possam testar e dar feedback antes do desenvolvimento completo.
+- **Treinamento para Usuários:** Fornecer treinamento adequado para os usuários finais, garantindo que eles saibam como usar o sistema de forma eficiente.
+
+---
+
+## 8. Quais tecnologias você sugeriria para o desenvolvimento do sistema?
+- **Frontend:**
+  - **React** ou **Vue.js:** Para construir uma interface de usuário interativa e reativa.
+  - **HTML5, CSS3 e JavaScript:** Para criar as páginas e interatividade do sistema.
+  
+- **Backend:**
+  - **Node.js** com **Express.js:** Para criar a lógica do servidor e APIs RESTful.
+  - **Python (Django/Flask):** Como alternativa para backend, se a equipe preferir trabalhar com Python.
+
+- **Banco de Dados:**
+  - **MySQL** ou **PostgreSQL:** Bancos de dados relacionais para armazenar informações de usuários, campanhas, clientes e registros de ligações.
+
+- **Autenticação:**
+  - **JWT (JSON Web Tokens)** ou **OAuth2.0:** Para a autenticação e segurança dos usuários.
+
+- **Notificações:**
+  - **Firebase Cloud Messaging** ou **Push.js:** Para enviar notificações em tempo real para os supervisores.
+
+- **Hospedagem e Deploy:**
+  - **AWS** ou **DigitalOcean:** Para hospedar o backend e o banco de dados.
+
+- **Controle de versão:**
+  - **Git** e **GitHub:** Para versionamento e colaboração no código.
 
