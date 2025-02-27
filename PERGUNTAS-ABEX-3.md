@@ -10,7 +10,7 @@
 - Rafael
 - Ruan
 - Guilherme Thomas
-- Vitor
+- Bernardo Dal Piva
 
 ### 1.3 Demandante
 **Equipe de Desenvolvimento e Gestão da Plataforma**
