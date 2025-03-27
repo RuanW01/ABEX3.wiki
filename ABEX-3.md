@@ -129,3 +129,11 @@ Este diagrama representa o fluxo de atividades dentro da plataforma de troca de 
 
 A plataforma permite que usuários cadastrem livros para troca, busquem títulos, participem de clubes de leitura e avaliem trocas realizadas. Administradores gerenciam cadastros e moderações, enquanto o sistema sugere livros e gerencia a segurança dos dados.
 
+## 3.2 Diagrama de Sequência - Plataforma de Troca de Livros
+
+Este diagrama representa a interação sequencial entre os diferentes componentes da plataforma de troca de livros, detalhando as mensagens trocadas entre usuários, administradores e o sistema durante os processos de cadastro, busca, troca e avaliação de livros.
+
+### Visão Geral
+O diagrama de sequência ilustra como as ações de um usuário, como cadastrar um livro para troca ou buscar um título, são processadas pela plataforma, com as devidas verificações de segurança e validações realizadas pelo sistema. Ele também mostra a interação entre administradores e a plataforma para gerenciamento de cadastros e moderação de conteúdo, além de como o sistema realiza sugestões personalizadas de livros com base no histórico de trocas e preferências do usuário.
+
+
