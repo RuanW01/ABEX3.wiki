@@ -69,9 +69,3 @@ Este diagrama representa o fluxo de atividades dentro da plataforma de troca de 
 
 A plataforma permite que usuários cadastrem livros para troca, busquem títulos, participem de clubes de leitura e avaliem trocas realizadas. Administradores gerenciam cadastros e moderações, enquanto o sistema sugere livros e gerencia a segurança dos dados.
 
-## Diagrama UML
-
-O diagrama abaixo ilustra o fluxo das principais atividades da plataforma.
-
-![Diagrama de Atividades](https://uml.planttext.com/plantuml/png/ZPJ1RjGm48RlUOfHJxjIUO5T2Rgq1LM2QiK25yHX4azsZHmx6ZivW7YOYaCb98vzWhmOOpjPKd
-
