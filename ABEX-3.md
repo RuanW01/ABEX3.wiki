@@ -58,3 +58,20 @@ O objetivo principal do projeto é desenvolver uma plataforma online que facilit
 - **Avaliar Livro:** O usuário pode deixar uma avaliação sobre o estado de conservação de um livro compartilhado.
 - **Criar Lista de Desejos:** O usuário pode criar uma lista de livros que gostaria de receber em troca.
 - **Gerenciar Conta:** O administrador pode gerenciar as contas dos usuários e moderar as trocas de livros.
+
+## 3. Diagrama de ativididade
+
+# Diagrama de Atividades - Plataforma de Troca de Livros
+
+Este diagrama representa o fluxo de atividades dentro da plataforma de troca de livros, incluindo interações do usuário, administrador e do próprio sistema.
+
+## Visão Geral
+
+A plataforma permite que usuários cadastrem livros para troca, busquem títulos, participem de clubes de leitura e avaliem trocas realizadas. Administradores gerenciam cadastros e moderações, enquanto o sistema sugere livros e gerencia a segurança dos dados.
+
+## Diagrama UML
+
+O diagrama abaixo ilustra o fluxo das principais atividades da plataforma.
+
+![Diagrama de Atividades](https://uml.planttext.com/plantuml/png/ZPJ1RjGm48RlUOfHJxjIUO5T2Rgq1LM2QiK25yHX4azsZHmx6ZivW7YOYaCb98vzWhmOOpjPKd
+
