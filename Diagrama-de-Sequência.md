@@ -1,1 +1,1 @@
-![VLD1JiD03BplAopkVA07HAaG9n02yG1tuoAZpJfQxqQ8to0EFN7a1VaOtZG55T8UaynuFEF9fMPCkRJ1EVHP4ZnfmSGoFIsRbYDhJjX8Sfr1sNE7CSFPVS2C6qajdW4gF1gAMdHk6W3d5_jt2rXwKaL0w7v8ixYheXuXS9y4J0mX9_7efkyLEh4My42sNwnWSm0DxLWA3MidSVZi](https://github.com/user-attachments/assets/fe56fcfa-4ace-4c45-b5a6-39725ec8a36f)
+![Plataforma de Troca de Livros Comunitária - Diagrama de Atividades](https://github.com/user-attachments/assets/bf57af16-695c-4b77-bdbc-f214cd7b4e62)
