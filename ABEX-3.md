@@ -4,11 +4,9 @@
 Plataforma de Troca de Livros Comunitária
 
 ## 1.2 Integrantes da Equipe
-- Ruan
-- Rafael
-- João Decarli
-- Guilherme Thomas
-- Bernardo Dal Piva
+- Rafael Lucas Rockenbach
+- João Wictor Decarli
+- Bernardo Dal Piva Bernardi
 
 ## 1.3 Demandante
 Comunidade de Leitores e Bibliotecas Locais
